@@ -255,3 +255,17 @@ def run_app() -> None:
     root = tk.Tk()
     FloodApp(root)
     root.mainloop()
+
+#to choose color shade this function helped me by printing-
+#-the shades of a color from lightest to darkest in hex format
+# import colorsys
+#
+# def print_shades(hex_color, n=15):
+#     h = hex_color.lstrip("#")
+#     r, g, b = (int(h[i:i+2], 16) / 255 for i in (0, 2, 4))
+#     hue, light, sat = colorsys.rgb_to_hls(r, g, b)
+#     print(hex_color)
+#     for i in range(n):
+#         l = 0.95 - i * (0.90 / (n - 1))   # from very light to very dark
+#         r2, g2, b2 = colorsys.hls_to_rgb(hue, l, sat)
+#         print("  #%02x%02x%02x" % (round(r2*255), round(g2*255), round(b2*255)))
